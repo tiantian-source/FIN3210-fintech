@@ -1,0 +1,84 @@
+{
+  "valuation": "2026-11-25",
+  "maturity": "2027-02-23",
+  "spot": 7.2,
+  "sigma": 0.06,
+  "risk_source": "synthetic",
+  "pricing_sigma": 0.06,
+  "rd": 0.02,
+  "rf": 0.04,
+  "cost": 5200000,
+  "cost_in_opening": true,
+  "target": 500000,
+  "target_basis": "remaining",
+  "coverage": 0.7,
+  "budget": 33600,
+  "fee": 0,
+  "forward": 7.18,
+  "strike": 7.2,
+  "premium": 0.06,
+  "quote_source": "simulated",
+  "margin": {
+    "amount": 0,
+    "currency": "CNY"
+  },
+  "delivery_at": "2027-02-23T15:00",
+  "premium_at": "2026-11-25T12:00",
+  "opening": {
+    "USD": {
+      "balance": 0,
+      "minimum": 0,
+      "at": "2026-11-25T08:00"
+    },
+    "CNY": {
+      "balance": 1000000,
+      "minimum": 0,
+      "at": "2026-11-25T08:00"
+    }
+  },
+  "flows": [
+    {
+      "id": "r1",
+      "at": "2027-02-23T09:00",
+      "usd": 600000
+    },
+    {
+      "id": "r2",
+      "at": "2027-02-23T09:00",
+      "usd": 400000
+    },
+    {
+      "id": "p1",
+      "at": "2027-02-23T10:00",
+      "usd": -200000
+    }
+  ],
+  "positions": [],
+  "fixed": [
+    {
+      "2027-02-23": 6.9
+    },
+    {
+      "2027-02-23": 7.3
+    }
+  ],
+  "stresses": [
+    {
+      "name": "按时到账",
+      "rates": {
+        "2027-02-23": 6.9
+      }
+    },
+    {
+      "name": "第二笔延期30天",
+      "move": {
+        "r2": "2027-03-25T09:00"
+      },
+      "rates": {
+        "2027-02-23": 6.9
+      }
+    }
+  ],
+  "realized_operating": 0,
+  "funding_rate": 0.05
+}
